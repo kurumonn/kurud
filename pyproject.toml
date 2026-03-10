@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "word-kurud-secure"
+version = "0.1.0"
+description = "Local encrypted document snapshots for ransomware-resilient recovery"
+requires-python = ">=3.10"
+dependencies = [
+  "cryptography>=43.0.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
