@@ -42,4 +42,8 @@ python -m kurud_secure.cli recover --doc-key sample --snapshot 1
 - `KURUD_MASTER_KEY` があればそれを使用
 - なければローカルストア初期化時に `master.key` を生成
 - 復旧時は指定世代までのチェーン検証に成功した場合のみ復元
-# kurud
+
+## ライセンス
+
+MIT License を採用しています。  
+詳細は [LICENSE](LICENSE) を参照してください。
